@@ -73,6 +73,8 @@
     "postcss": "8.5.26",
     "sharp": "0.35.5",
     "source-map-js": "1.2.2",
-    "brace-expansion@1": "1.1.21"
+    "brace-expansion@1": "1.1.21",
+    "cross-spawn": "7.1.1",
+    "minimatch": "11.0.10"
   }
 }
